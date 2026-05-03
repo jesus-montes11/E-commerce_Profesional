@@ -12,7 +12,7 @@ const Navbar = () => {
       <ul className='flex items-center gap-3'>
         <li className='font-semibold text-lg'>
           <NavLink to='/'>
-            Shopi
+            BRIAMSHOP
           </NavLink>
         </li>
         <li>
@@ -78,7 +78,7 @@ const Navbar = () => {
       </ul>
       <ul className='flex items-center gap-3'>
         <li className='text-black/60'>
-          teff@platzi.com
+          G-sus@gmail.com
         </li>
         <li>
           <NavLink
